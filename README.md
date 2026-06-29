@@ -21,7 +21,7 @@ A modern, responsive, and robust Full Stack Todo Application. The frontend is bu
 - React Router DOM
 - Axios
 - Lucide React (Icons)
-- Vanilla CSS (CSS Modules approach)
+- Monish CSS (CSS Modules approach)
 
 **Backend:**
 - Node.js
